@@ -28,6 +28,18 @@ if ( ! defined( 'WPINC' ) ) {
                 <strong><?php echo esc_html( $counts['dismissed'] ); ?></strong> <?php esc_html_e( 'Dismissed', 'broken-link-checker' ); ?>
             </span>
         </div>
+        <div class="blc-export-buttons">
+            <?php $export_nonce = wp_create_nonce( 'blc_export' ); ?>
+            <a href="<?php echo esc_url( add_query_arg( array( 'blc_export' => '1', 'format' => 'csv', 'filter' => $filter, 'nonce' => $export_nonce ) ) ); ?>" class="button">
+                <span class="dashicons dashicons-download"></span> <?php esc_html_e( 'Export CSV', 'broken-link-checker' ); ?>
+            </a>
+            <a href="<?php echo esc_url( add_query_arg( array( 'blc_export' => '1', 'format' => 'excel', 'filter' => $filter, 'nonce' => $export_nonce ) ) ); ?>" class="button">
+                <span class="dashicons dashicons-media-spreadsheet"></span> <?php esc_html_e( 'Export Excel', 'broken-link-checker' ); ?>
+            </a>
+            <a href="<?php echo esc_url( add_query_arg( array( 'blc_export' => '1', 'format' => 'pdf', 'filter' => $filter, 'nonce' => $export_nonce ) ) ); ?>" class="button">
+                <span class="dashicons dashicons-pdf"></span> <?php esc_html_e( 'Generate Report', 'broken-link-checker' ); ?>
+            </a>
+        </div>
     </div>
 
     <div class="blc-filters">

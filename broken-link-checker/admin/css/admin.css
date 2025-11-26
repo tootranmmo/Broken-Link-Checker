@@ -9,12 +9,18 @@
     background: #fff;
     border: 1px solid #ccd0d4;
     border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 .blc-stats-summary {
     display: flex;
     gap: 30px;
     flex-wrap: wrap;
+    flex: 1;
 }
 
 .blc-stat-item {
@@ -32,6 +38,24 @@
 
 .blc-stat-item.blc-ok strong {
     color: #00a32a;
+}
+
+.blc-export-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.blc-export-buttons .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.blc-export-buttons .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
 }
 
 /* Filters */

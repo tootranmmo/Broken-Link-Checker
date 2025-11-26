@@ -1,0 +1,338 @@
+# Vietnamese translation for Broken Link Checker
+# Copyright (C) 2024 TooTranMMO
+# This file is distributed under the same license as the Broken Link Checker package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Broken Link Checker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/tootranmmo/Broken-Link-Checker\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Main plugin
+msgid "Broken Link Checker"
+msgstr "Kiểm Tra Liên Kết Hỏng"
+
+msgid "Link Checker"
+msgstr "Kiểm Tra Liên Kết"
+
+msgid "Settings"
+msgstr "Cài Đặt"
+
+# Stats
+msgid "Total Links"
+msgstr "Tổng Số Liên Kết"
+
+msgid "Broken"
+msgstr "Hỏng"
+
+msgid "Working"
+msgstr "Hoạt Động"
+
+msgid "Dismissed"
+msgstr "Đã Bỏ Qua"
+
+# Filters
+msgid "All"
+msgstr "Tất Cả"
+
+msgid "Search URLs..."
+msgstr "Tìm Kiếm URL..."
+
+msgid "Search"
+msgstr "Tìm Kiếm"
+
+# Export
+msgid "Export CSV"
+msgstr "Xuất CSV"
+
+msgid "Export Excel"
+msgstr "Xuất Excel"
+
+msgid "Generate Report"
+msgstr "Tạo Báo Cáo"
+
+# Actions
+msgid "Bulk Actions"
+msgstr "Thao Tác Hàng Loạt"
+
+msgid "Recheck"
+msgstr "Kiểm Tra Lại"
+
+msgid "Dismiss"
+msgstr "Bỏ Qua"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Apply"
+msgstr "Áp Dụng"
+
+msgid "Edit"
+msgstr "Sửa"
+
+msgid "Unlink"
+msgstr "Gỡ Liên Kết"
+
+msgid "Restore"
+msgstr "Khôi Phục"
+
+# Table headers
+msgid "URL"
+msgstr "Đường Dẫn"
+
+msgid "Status"
+msgstr "Trạng Thái"
+
+msgid "Type"
+msgstr "Loại"
+
+msgid "HTTP Code"
+msgstr "Mã HTTP"
+
+msgid "Last Checked"
+msgstr "Lần Kiểm Tra Cuối"
+
+msgid "Last Check"
+msgstr "Lần Kiểm Tra Cuối"
+
+msgid "Actions"
+msgstr "Thao Tác"
+
+msgid "Found In"
+msgstr "Tìm Thấy Trong"
+
+msgid "Check Now"
+msgstr "Kiểm Tra Ngay"
+
+# Messages
+msgid "No broken links found. Great job!"
+msgstr "Không tìm thấy liên kết hỏng. Tuyệt vời!"
+
+msgid "No links found."
+msgstr "Không tìm thấy liên kết nào."
+
+msgid "Links will appear here as they are scanned from your posts, pages, and comments."
+msgstr "Các liên kết sẽ xuất hiện ở đây khi chúng được quét từ bài viết, trang và bình luận của bạn."
+
+# Modal
+msgid "Edit Link"
+msgstr "Sửa Liên Kết"
+
+msgid "New URL:"
+msgstr "URL Mới:"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+# Settings sections
+msgid "General Settings"
+msgstr "Cài Đặt Chung"
+
+msgid "Content Types to Check"
+msgstr "Loại Nội Dung Cần Kiểm Tra"
+
+msgid "Display & SEO"
+msgstr "Hiển Thị & SEO"
+
+msgid "Email Notifications"
+msgstr "Thông Báo Email"
+
+msgid "Advanced Settings"
+msgstr "Cài Đặt Nâng Cao"
+
+# Settings fields
+msgid "Enable Link Checking"
+msgstr "Bật Kiểm Tra Liên Kết"
+
+msgid "Monitor links and check for broken ones"
+msgstr "Giám sát liên kết và kiểm tra các liên kết hỏng"
+
+msgid "Check Interval"
+msgstr "Khoảng Thời Gian Kiểm Tra"
+
+msgid "hours between checks"
+msgstr "giờ giữa các lần kiểm tra"
+
+msgid "Check Posts"
+msgstr "Kiểm Tra Bài Viết"
+
+msgid "Scan posts for broken links"
+msgstr "Quét bài viết tìm liên kết hỏng"
+
+msgid "Check Pages"
+msgstr "Kiểm Tra Trang"
+
+msgid "Scan pages for broken links"
+msgstr "Quét trang tìm liên kết hỏng"
+
+msgid "Check Comments"
+msgstr "Kiểm Tra Bình Luận"
+
+msgid "Scan comments for broken links"
+msgstr "Quét bình luận tìm liên kết hỏng"
+
+msgid "Check Images"
+msgstr "Kiểm Tra Hình Ảnh"
+
+msgid "Check image sources"
+msgstr "Kiểm tra nguồn hình ảnh"
+
+msgid "Mark Broken Links"
+msgstr "Đánh Dấu Liên Kết Hỏng"
+
+msgid "Highlight broken links with custom CSS (visible to logged-in editors)"
+msgstr "Làm nổi bật liên kết hỏng bằng CSS tùy chỉnh (hiển thị cho biên tập viên đã đăng nhập)"
+
+msgid "Broken Link CSS"
+msgstr "CSS Liên Kết Hỏng"
+
+msgid "Nofollow Broken Links"
+msgstr "Nofollow Liên Kết Hỏng"
+
+msgid "Add rel=\"nofollow\" to broken links"
+msgstr "Thêm rel=\"nofollow\" vào liên kết hỏng"
+
+msgid "Enable Notifications"
+msgstr "Bật Thông Báo"
+
+msgid "Send email notifications when broken links are found"
+msgstr "Gửi thông báo email khi tìm thấy liên kết hỏng"
+
+msgid "Email Address"
+msgstr "Địa Chỉ Email"
+
+msgid "Notification Frequency"
+msgstr "Tần Suất Thông Báo"
+
+msgid "Daily"
+msgstr "Hàng Ngày"
+
+msgid "Weekly"
+msgstr "Hàng Tuần"
+
+msgid "Connection Timeout"
+msgstr "Thời Gian Chờ Kết Nối"
+
+msgid "seconds"
+msgstr "giây"
+
+msgid "Exclusion List"
+msgstr "Danh Sách Loại Trừ"
+
+msgid "Enter URLs or patterns to exclude from checking (one per line). You can use wildcards (*)."
+msgstr "Nhập URL hoặc mẫu để loại trừ khỏi kiểm tra (mỗi dòng một). Bạn có thể sử dụng ký tự đại diện (*)."
+
+# Tools
+msgid "Tools"
+msgstr "Công Cụ"
+
+msgid "Manual Scan"
+msgstr "Quét Thủ Công"
+
+msgid "Manually trigger a scan of your content for links."
+msgstr "Kích hoạt thủ công quét nội dung của bạn để tìm liên kết."
+
+msgid "Start Scan"
+msgstr "Bắt Đầu Quét"
+
+msgid "Plugin Information"
+msgstr "Thông Tin Plugin"
+
+msgid "Version:"
+msgstr "Phiên Bản:"
+
+msgid "Database Version:"
+msgstr "Phiên Bản Cơ Sở Dữ Liệu:"
+
+msgid "Total Links Tracked:"
+msgstr "Tổng Số Liên Kết Được Theo Dõi:"
+
+# Dashboard widget
+msgid "Recent Broken Links"
+msgstr "Liên Kết Hỏng Gần Đây"
+
+msgid "View All Broken Links"
+msgstr "Xem Tất Cả Liên Kết Hỏng"
+
+# Misc
+msgid "Comment"
+msgstr "Bình Luận"
+
+msgid "ago"
+msgstr "trước"
+
+msgid "Never"
+msgstr "Chưa Bao Giờ"
+
+msgid "Checking..."
+msgstr "Đang Kiểm Tra..."
+
+msgid "Processing..."
+msgstr "Đang Xử Lý..."
+
+msgid "Saving..."
+msgstr "Đang Lưu..."
+
+msgid "Unlinking..."
+msgstr "Đang Gỡ Liên Kết..."
+
+msgid "Dismissing..."
+msgstr "Đang Bỏ Qua..."
+
+msgid "Restoring..."
+msgstr "Đang Khôi Phục..."
+
+# Confirmation messages
+msgid "Are you sure you want to delete this link?"
+msgstr "Bạn có chắc chắn muốn xóa liên kết này không?"
+
+msgid "Are you sure you want to remove this link?"
+msgstr "Bạn có chắc chắn muốn gỡ bỏ liên kết này không?"
+
+msgid "Are you sure you want to delete the selected links?"
+msgstr "Bạn có chắc chắn muốn xóa các liên kết đã chọn không?"
+
+# Success messages
+msgid "Link dismissed"
+msgstr "Đã bỏ qua liên kết"
+
+msgid "Link restored"
+msgstr "Đã khôi phục liên kết"
+
+msgid "Link checked: %s"
+msgstr "Đã kiểm tra liên kết: %s"
+
+msgid "Updated %d instances"
+msgstr "Đã cập nhật %d lần xuất hiện"
+
+msgid "Unlinked %d instances"
+msgstr "Đã gỡ %d lần xuất hiện"
+
+msgid "Processed %d links"
+msgstr "Đã xử lý %d liên kết"
+
+msgid "Scan started"
+msgstr "Đã bắt đầu quét"
+
+# Error messages
+msgid "Insufficient permissions"
+msgstr "Không đủ quyền"
+
+msgid "Invalid parameters"
+msgstr "Tham số không hợp lệ"
+
+msgid "Link not found"
+msgstr "Không tìm thấy liên kết"
+
+msgid "Invalid link ID"
+msgstr "ID liên kết không hợp lệ"
+
+msgid "Invalid nonce"
+msgstr "Nonce không hợp lệ"

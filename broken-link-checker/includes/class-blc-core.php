@@ -35,6 +35,8 @@ class BLC_Core {
         require_once BLC_PLUGIN_DIR . 'includes/class-blc-link.php';
         require_once BLC_PLUGIN_DIR . 'includes/class-blc-scanner.php';
         require_once BLC_PLUGIN_DIR . 'includes/class-blc-checker.php';
+        require_once BLC_PLUGIN_DIR . 'includes/class-blc-webhooks.php';
+        require_once BLC_PLUGIN_DIR . 'includes/class-blc-rest-api.php';
 
         // Admin classes
         if ( is_admin() ) {
@@ -81,6 +83,9 @@ class BLC_Core {
         // Post save hooks
         $this->loader->add_action( 'save_post', $admin, 'mark_post_for_rescan', 10, 2 );
         $this->loader->add_action( 'comment_post', $admin, 'mark_comment_for_rescan' );
+
+        // Export handler
+        $this->loader->add_action( 'admin_init', $admin, 'handle_export' );
     }
 
     /**

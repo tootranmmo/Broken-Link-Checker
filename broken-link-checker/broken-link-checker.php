@@ -60,3 +60,10 @@ function run_broken_link_checker() {
 }
 
 run_broken_link_checker();
+
+/**
+ * Load WP-CLI commands if WP-CLI is available.
+ */
+if ( defined( 'WP_CLI' ) && WP_CLI ) {
+    require_once BLC_PLUGIN_DIR . 'includes/class-blc-cli.php';
+}

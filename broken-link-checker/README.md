@@ -54,6 +54,44 @@ Broken Link Checker is a powerful WordPress plugin that automatically scans your
 - **Per-Site Management**: Each site maintains its own link database
 - **Auto-Activation**: Automatically activates on new sites in the network
 
+### Export & Reporting
+- **CSV Export**: Export broken links to CSV format
+- **Excel Export**: Generate Excel-compatible spreadsheets
+- **PDF Reports**: Create professional PDF reports with statistics
+- **Custom Filters**: Export only specific link types or statuses
+
+### WP-CLI Support
+- **Command Line Interface**: Manage broken links via WP-CLI
+- **Automated Scanning**: `wp blc scan` - Scan content for links
+- **Link Checking**: `wp blc check` - Check links for broken status
+- **Generate Reports**: `wp blc report --format=csv`
+- **Get Statistics**: `wp blc stats` - View link statistics
+- **Fix Links**: `wp blc fix <link-id> <new-url>` - Update broken links
+- **Bulk Operations**: Perfect for automation and cron jobs
+
+### Webhook Integrations
+- **Slack Notifications**: Get alerts in Slack channels
+- **Discord Integration**: Receive notifications in Discord
+- **Telegram Bot**: Send alerts to Telegram chats
+- **Custom Webhooks**: Connect to any webhook-enabled service
+- **Daily Summaries**: Automated daily/weekly status reports
+- **Real-time Alerts**: Instant notifications when links break
+
+### REST API
+- **RESTful Endpoints**: Full REST API for external integrations
+- **Get Links**: `GET /wp-json/blc/v1/links`
+- **Check Link**: `POST /wp-json/blc/v1/links/{id}/check`
+- **Update Link**: `PUT /wp-json/blc/v1/links/{id}`
+- **Get Statistics**: `GET /wp-json/blc/v1/stats`
+- **Authentication**: WordPress REST API authentication
+- **Third-party Integration**: Connect with external monitoring tools
+
+### Internationalization
+- **Multi-language Support**: Fully translatable
+- **Vietnamese Translation**: Built-in Vietnamese language pack
+- **Translation Ready**: POT files included for easy translation
+- **RTL Support**: Right-to-left language compatible
+
 ## Installation
 
 1. Download the plugin files
@@ -141,11 +179,127 @@ The plugin is designed to be lightweight:
 - Configurable limits to prevent server overload
 - Efficient database queries with proper indexing
 
+## WP-CLI Commands
+
+The plugin provides comprehensive WP-CLI support for automation:
+
+```bash
+# Scan content for links
+wp blc scan
+wp blc scan --limit=50
+wp blc scan --type=post
+
+# Check links for broken status
+wp blc check
+wp blc check --limit=100
+wp blc check --recheck-broken
+
+# Generate reports
+wp blc report
+wp blc report --format=csv
+wp blc report --format=csv --output=broken-links.csv
+wp blc report --format=json --output=report.json
+
+# View statistics
+wp blc stats
+
+# Fix broken links
+wp blc fix <link-id> <new-url>
+wp blc fix 123 https://example.com/new-page
+
+# Unlink broken links
+wp blc unlink <link-id>
+
+# Clear all data
+wp blc clear --yes
+```
+
+## REST API Endpoints
+
+Access broken link data via REST API:
+
+```bash
+# Get all links
+GET /wp-json/blc/v1/links
+GET /wp-json/blc/v1/links?broken=1&limit=50
+
+# Get single link
+GET /wp-json/blc/v1/links/123
+
+# Check a link
+POST /wp-json/blc/v1/links/123/check
+
+# Update a link
+PUT /wp-json/blc/v1/links/123
+{
+  "url": "https://example.com/new-url"
+}
+
+# Delete a link
+DELETE /wp-json/blc/v1/links/123
+
+# Get statistics
+GET /wp-json/blc/v1/stats
+
+# Start scan
+POST /wp-json/blc/v1/scan
+{
+  "limit": 10
+}
+```
+
+**Authentication:**
+All REST API endpoints require WordPress authentication. You can use:
+- Application Passwords
+- OAuth tokens
+- Cookie authentication (for same-site requests)
+
+## Webhook Configuration
+
+Configure webhooks in Settings to receive real-time notifications:
+
+**Slack:**
+1. Create an incoming webhook in your Slack workspace
+2. Copy the webhook URL
+3. Paste it in Settings > Webhooks > Slack Webhook URL
+
+**Discord:**
+1. Go to your Discord server settings
+2. Create a webhook in the desired channel
+3. Copy the webhook URL
+4. Paste it in Settings > Webhooks > Discord Webhook URL
+
+**Telegram:**
+1. Create a bot using @BotFather
+2. Get your bot token
+3. Get your chat ID (use @userinfobot)
+4. Enter both in Settings > Webhooks
+
+**Custom Webhooks:**
+Send JSON payloads to any webhook endpoint. Payload format:
+```json
+{
+  "event": "broken_link_detected",
+  "timestamp": "2024-01-01T00:00:00Z",
+  "site": {
+    "name": "Your Site Name",
+    "url": "https://yoursite.com"
+  },
+  "link": {
+    "url": "https://broken-url.com",
+    "http_code": 404,
+    "status_text": "Not Found"
+  },
+  "found_in": [...]
+}
+```
+
 ## Requirements
 
 - WordPress 5.0 or higher
 - PHP 7.2 or higher
 - MySQL 5.6 or higher
+- WP-CLI (optional, for CLI commands)
 
 ## Frequently Asked Questions
 
@@ -176,15 +330,22 @@ A: Yes, the plugin fully supports WordPress multisite installations.
 - Initial release
 - Automatic link monitoring for posts, pages, and comments
 - Broken link detection with HTTP status codes
-- Image validation
-- Inline link editing
-- Dashboard widget
-- Email notifications
-- Multisite support
+- Image validation and broken image alerts
+- Inline link editing, unlinking, and dismissing
+- Dashboard widget for quick overview
+- Email notification system
+- Multisite support with network-wide activation
 - Comprehensive admin interface
 - Search and filter capabilities
 - Bulk actions
-- Customizable settings
+- Customizable settings with extensive options
+- **Export & Reporting**: CSV, Excel, and PDF export functionality
+- **WP-CLI Commands**: Full command-line interface support
+- **Webhook Integrations**: Slack, Discord, Telegram, and custom webhooks
+- **REST API**: Complete RESTful API endpoints
+- **Internationalization**: Vietnamese translation included
+- **Performance Dashboard**: Advanced statistics and analytics
+- **SEO Protection**: Custom CSS and nofollow options
 
 ## Support
 

@@ -487,4 +487,51 @@ class BLC_Admin {
             array( '%d', '%s' )
         );
     }
+
+    /**
+     * Handle export download.
+     */
+    public function handle_export() {
+        if ( ! isset( $_GET['blc_export'] ) || ! isset( $_GET['nonce'] ) ) {
+            return;
+        }
+
+        if ( ! wp_verify_nonce( $_GET['nonce'], 'blc_export' ) ) {
+            wp_die( 'Invalid nonce' );
+        }
+
+        if ( ! current_user_can( 'edit_posts' ) ) {
+            wp_die( 'Insufficient permissions' );
+        }
+
+        require_once BLC_PLUGIN_DIR . 'includes/class-blc-exporter.php';
+        $exporter = new BLC_Exporter();
+
+        $format = isset( $_GET['format'] ) ? sanitize_text_field( $_GET['format'] ) : 'csv';
+        $filter = isset( $_GET['filter'] ) ? sanitize_text_field( $_GET['filter'] ) : '';
+
+        $args = array();
+        if ( $filter === 'broken' ) {
+            $args['broken'] = 1;
+        } elseif ( $filter === 'dismissed' ) {
+            $args['status'] = 'dismissed';
+        }
+
+        $site_name = sanitize_file_name( get_bloginfo( 'name' ) );
+        $date = date( 'Y-m-d' );
+
+        if ( $format === 'csv' ) {
+            $content = $exporter->export_to_csv( $args );
+            $filename = "broken-links-{$site_name}-{$date}.csv";
+            $exporter->send_csv_download( $filename, $content );
+        } elseif ( $format === 'excel' ) {
+            $content = $exporter->export_to_excel( $args );
+            $filename = "broken-links-{$site_name}-{$date}.xls";
+            $exporter->send_excel_download( $filename, $content );
+        } elseif ( $format === 'pdf' ) {
+            $content = $exporter->generate_pdf_report( $args );
+            $filename = "broken-links-report-{$site_name}-{$date}.html";
+            $exporter->send_pdf_download( $filename, $content );
+        }
+    }
 }
