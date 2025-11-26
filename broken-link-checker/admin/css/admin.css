@@ -1,0 +1,283 @@
+/**
+ * Admin CSS for Broken Link Checker
+ */
+
+/* Header Stats */
+.blc-header {
+    margin: 20px 0;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.blc-stats-summary {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.blc-stat-item {
+    display: inline-block;
+}
+
+.blc-stat-item strong {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.blc-stat-item.blc-broken strong {
+    color: #d63638;
+}
+
+.blc-stat-item.blc-ok strong {
+    color: #00a32a;
+}
+
+/* Filters */
+.blc-filters {
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.blc-search-form {
+    display: flex;
+    gap: 10px;
+}
+
+.blc-search-form input[type="search"] {
+    min-width: 300px;
+}
+
+/* Bulk Actions */
+.blc-bulk-actions {
+    margin: 15px 0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Table Styles */
+.blc-url-column {
+    max-width: 400px;
+}
+
+.blc-url {
+    word-break: break-all;
+    text-decoration: none;
+}
+
+.blc-url-wrapper {
+    line-height: 1.6;
+}
+
+.blc-instances {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #f0f0f1;
+    font-size: 12px;
+    color: #646970;
+}
+
+.blc-instances a {
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.blc-status-column {
+    text-align: center;
+}
+
+.blc-status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.blc-status-ok {
+    background: #d5f4e6;
+    color: #00a32a;
+}
+
+.blc-status-broken {
+    background: #fce8e8;
+    color: #d63638;
+}
+
+.blc-status-warning {
+    background: #fff8e5;
+    color: #dba617;
+}
+
+.blc-status-dismissed {
+    background: #f0f0f1;
+    color: #646970;
+}
+
+.blc-type-column,
+.blc-date-column {
+    text-align: center;
+}
+
+.blc-actions-column {
+    white-space: nowrap;
+}
+
+.blc-actions-column .button {
+    margin: 2px;
+}
+
+/* No Links Message */
+.blc-no-links {
+    padding: 40px 20px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.blc-no-links p:first-child {
+    font-size: 16px;
+    font-weight: 600;
+    color: #00a32a;
+}
+
+/* Modal Styles */
+.blc-modal {
+    display: none;
+    position: fixed;
+    z-index: 999999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.blc-modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 0;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    width: 500px;
+    max-width: 90%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.blc-modal-content h2 {
+    margin: 0;
+    padding: 20px;
+    border-bottom: 1px solid #f0f0f1;
+    font-size: 18px;
+}
+
+.blc-modal-body {
+    padding: 20px;
+}
+
+.blc-modal-body label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.blc-modal-body input[type="text"] {
+    width: 100%;
+}
+
+.blc-modal-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #f0f0f1;
+    text-align: right;
+}
+
+.blc-modal-footer .button {
+    margin-left: 8px;
+}
+
+.blc-modal-close {
+    color: #646970;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.blc-modal-close:hover,
+.blc-modal-close:focus {
+    color: #d63638;
+}
+
+/* Settings Page */
+.blc-tools {
+    margin-top: 40px;
+}
+
+.blc-tool-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.blc-tool-section h3 {
+    margin-top: 0;
+}
+
+#blc-scan-spinner {
+    float: none;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+#blc-scan-result {
+    margin-top: 15px;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .blc-stats-summary {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .blc-filters {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .blc-search-form input[type="search"] {
+        min-width: 200px;
+    }
+
+    .blc-modal-content {
+        width: 95%;
+        margin: 20% auto;
+    }
+
+    .blc-actions-column .button {
+        display: block;
+        width: 100%;
+        margin: 4px 0;
+    }
+}
+
+/* Loading State */
+.blc-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.blc-check-link.loading::after {
+    content: " ...";
+}
